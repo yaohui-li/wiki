@@ -68,5 +68,7 @@ CSS中的盒子可以想象成一个包装箱子，它包括以下几个部分�
 2. **两种计算模式**：通过 \`box-sizing\` 属性切换——\`content-box\`（标准模式，宽高仅指内容区）和 \`border-box\`（怪异模式，宽高包含 padding 和 border）。
 3. **行内/块级**：行级盒子水平排列，块级盒子垂直排列，决定了元素在页面中的流动方式。
 
-> 💡 最佳实践：项目中推荐全局使用 \`border-box\`（\`* { box-sizing: border-box }\`），避免手动计算边框和内边距带来的布局混乱。
+::: tip 💡
+最佳实践：项目中推荐全局使用 \`border-box\`（\`* { box-sizing: border-box }\`），避免手动计算边框和内边距带来的布局混乱。
+:::
 `;export{e as default};
